@@ -82,7 +82,7 @@ const edu = eduSnapshot.data() as Skills;
       const validation = educationSchema.safeParse({ name: input.value });
 
       if (!validation.success) {
-        errorSpan.textContent = validation.error.errors[0].message;
+        errorSpan.textContent = validation.error.issues[0].message;
         input.classList.add("border-red-500");
         submitButton.disabled = true;
       } else {

@@ -20,6 +20,29 @@ e o projecto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [0.3.0] - 2026-12-07
+
+### Alterado
+- `firebase-admin` 12 -> **14.5.1** (Firestore v9 por baixo, requer Node 22+).
+  O codigo ja usava os entry points modulares; so o `import type
+  { ServiceAccount }` passou para `firebase-admin/app`. Os codigos de erro
+  continuam no formato `auth/...`.
+- `zod` passa a dependencia directa (`^4.6.7`). Antes era resolvido por
+  acaso via `@shadcn/ui` (zod 3). `@hookform/resolvers` 4 -> 5 (suporte zod 4).
+  `validation.error.errors` -> `validation.error.issues` (API do zod 4) nas
+  paginas de education/skills.
+
+### Removido
+- `@shadcn/ui@0.0.4` (CLI antiga, nao usada em runtime; usar `npx shadcn@latest`).
+
+### Seguranca
+- `overrides`: `@grpc/grpc-js` -> `^1.14.7` (o `@firebase/firestore` do SDK
+  cliente fixa `~1.9.0`, vulneravel).
+- `npm audit`: de 23 para 9 vulnerabilidades, todas moderadas e na cadeia de
+  build da Netlify (`minimatch`/`glob`).
+
+---
+
 ## [0.2.0] - 2026-12-07
 
 ### Alterado
