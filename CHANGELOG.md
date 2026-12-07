@@ -20,6 +20,20 @@ e o projecto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [0.1.4] - 2026-12-07
+
+### Seguranca
+- `npm audit fix` (sem breaking changes): `cross-spawn`, `node-forge`,
+  `follow-redirects`, `@fastify/busboy`, `devalue`, `axios`, `fast-uri`
+  actualizados para versoes corrigidas.
+- `overrides` adicionais no `package.json`:
+  - `tar` -> `^8.1.4` (os dependentes pedem `^7`, sem fix na 7.x; requer Node 22+).
+  - `sharp` -> `^0.35.6` (o Astro 6 pede `^0.34`, fix so a partir da 0.35.5).
+- Ficam por resolver alertas que exigem upgrades major (astro 7,
+  @astrojs/netlify 8, firebase-admin 14, firebase, @shadcn/ui, zod).
+
+---
+
 ## [0.1.3] - 2026-12-07
 
 ### Seguranca
