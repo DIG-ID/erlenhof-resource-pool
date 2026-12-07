@@ -20,6 +20,19 @@ e o projecto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [0.3.2] - 2026-12-07
+
+### Corrigido
+- Producao dava `500` em todas as paginas desde a 0.3.0:
+  `ERR_REQUIRE_ESM` ao arrancar a funcao SSR. O `firebase-admin` 14 traz o
+  `jwks-rsa` 4, que faz `require()` do `jose` 6 (so ESM); isso so funciona em
+  Node >= 20.19 / 22.12 e o runtime das funcoes na Netlify e mais antigo.
+  `overrides`: `jwks-rsa` -> `^3.2.2` (usa `jose` 4, CommonJS). O
+  `firebase-admin` so usa `JwksClient`/`getSigningKeys()`, iguais na v3.
+  Testado com o bundle da funcao em Node 20.18 e 22.11.
+
+---
+
 ## [0.3.1] - 2026-12-07
 
 ### Seguranca
