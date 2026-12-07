@@ -20,6 +20,18 @@ e o projecto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [0.2.0] - 2026-12-07
+
+### Alterado
+- Upgrade para **Astro 7** (`astro` 6.4 -> 7.4.14), `@astrojs/react` 5 -> 7.1.9,
+  `@astrojs/netlify` 7 -> 8.2.14. Resolve o alerta critico do `astro`.
+- `compressHTML: true` no `astro.config.mjs` para manter o tratamento de
+  espacos em branco do Astro 6 (o default do v7 passou a `'jsx'`).
+- Adicionado `.nvmrc` (Node 24): o Astro 7 exige Node >= 22.23.4 e a Netlify
+  usa este ficheiro para escolher a versao de Node no build.
+
+---
+
 ## [0.1.4] - 2026-12-07
 
 ### Seguranca

@@ -8,6 +8,8 @@ import 'dotenv/config';
 // https://astro.build/config
 export default defineConfig({
   output: 'server',
+  // Keep Astro 6 whitespace handling (v7 default is 'jsx', which can merge inline text)
+  compressHTML: true,
   adapter: netlify(),
   integrations: [react()],
   vite: {
