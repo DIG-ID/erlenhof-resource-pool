@@ -20,6 +20,16 @@ e o projecto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [0.3.1] - 2026-12-07
+
+### Seguranca
+- `overrides` com scope para fechar os ultimos alertas Dependabot (moderados,
+  cadeia de build da Netlify via `@netlify/zip-it-and-ship-it`):
+  `minimatch@^10` -> `^11.0.10` e `glob@^13` -> `^14.0.8`.
+- `npm audit`: 0 vulnerabilidades.
+
+---
+
 ## [0.3.0] - 2026-12-07
 
 ### Alterado

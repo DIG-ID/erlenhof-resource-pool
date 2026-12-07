@@ -1,7 +1,7 @@
 {
   "name": "erlenhof-resource-pool",
   "type": "module",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -63,6 +63,8 @@
     "websocket-driver": "^0.8.3",
     "tar": "^8.1.4",
     "@grpc/grpc-js": "^1.14.7",
+    "minimatch@^10": "^11.0.10",
+    "glob@^13": "^14.0.8",
     "sharp": "^0.35.6"
   }
 }
