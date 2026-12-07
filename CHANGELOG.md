@@ -20,6 +20,17 @@ e o projecto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [0.1.3] - 2026-12-07
+
+### Seguranca
+- Dependencia transitiva `websocket-driver` (via `firebase` ->
+  `@firebase/database` -> `faye-websocket@0.11.4`) forcada para `^0.8.3`
+  atraves de `overrides` no `package.json`. Resolve 8 alertas Dependabot
+  (2 criticos, 5 altos, 1 moderado). O Firebase continua a fixar
+  `faye-websocket@0.11.4`, cujo range (`>=0.5.1`) aceita a versao corrigida.
+
+---
+
 ## [0.1.2] - 2026-06-23
 
 ### Corrigido
